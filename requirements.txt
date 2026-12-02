@@ -1,0 +1,13 @@
+# Core (required)
+python-docx>=1.2
+pyspellchecker>=0.8
+wordfreq>=3.0
+scikit-learn==1.9.1      # detector.joblib was trained with this version; other versions may fail to load it
+joblib>=1.4
+numpy>=2.0
+scipy>=1.11
+pypdf>=4.0               # PDF input
+
+# Language-model features (recommended; ~1 GB of models download on first run, CPU is fine)
+torch>=2.2
+transformers>=4.40
