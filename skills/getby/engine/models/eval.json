@@ -1,0 +1,109 @@
+{
+ "results": [
+  {
+   "model": "A_classifier",
+   "auroc": 0.9711,
+   "tpr_at_1fpr": 0.7544,
+   "acc_at_05": 0.914,
+   "auroc_by_source": {
+    "artnitolog": 0.9921,
+    "gohumanize": 0.9309,
+    "gpt_wiki_intro": 0.8786,
+    "hape": 0.9982,
+    "hc3": 0.9884,
+    "mage": 0.823
+   },
+   "auroc_academic": 0.9837
+  },
+  {
+   "model": "C_stylometric",
+   "auroc": 0.9673,
+   "tpr_at_1fpr": 0.7215,
+   "acc_at_05": 0.9011,
+   "auroc_by_source": {
+    "artnitolog": 0.9807,
+    "gohumanize": 0.9387,
+    "gpt_wiki_intro": 0.9324,
+    "hape": 0.998,
+    "hc3": 0.963,
+    "mage": 0.8444
+   },
+   "auroc_academic": 0.9861
+  },
+  {
+   "model": "meta_noLM",
+   "auroc": 0.9859,
+   "tpr_at_1fpr": 0.8447,
+   "acc_at_05": 0.9389,
+   "auroc_by_source": {
+    "artnitolog": 0.9935,
+    "gohumanize": 0.9628,
+    "gpt_wiki_intro": 0.9615,
+    "hape": 0.9991,
+    "hc3": 0.9934,
+    "mage": 0.9249
+   },
+   "auroc_academic": 0.9934
+  },
+  {
+   "model": "B_perplexity",
+   "auroc": 0.8863,
+   "tpr_at_1fpr": 0.4979,
+   "acc_at_05": 0.8116,
+   "auroc_by_source": {
+    "artnitolog": 0.8731,
+    "gohumanize": 0.6886,
+    "gpt_wiki_intro": 0.9667,
+    "hape": 0.9359,
+    "hc3": 1.0,
+    "mage": 0.6706
+   },
+   "auroc_academic": 0.8441
+  },
+  {
+   "model": "meta_full_stack",
+   "auroc": 0.9936,
+   "tpr_at_1fpr": 0.9325,
+   "acc_at_05": 0.9615,
+   "auroc_by_source": {
+    "artnitolog": 0.9916,
+    "gohumanize": 0.9871,
+    "gpt_wiki_intro": 0.9567,
+    "hape": 0.9998,
+    "hc3": 1.0,
+    "mage": 0.9176
+   },
+   "auroc_academic": 0.9983
+  },
+  {
+   "model": "meta_noLM_on_LMsubset",
+   "auroc": 0.9904,
+   "tpr_at_1fpr": 0.8312,
+   "acc_at_05": 0.9572,
+   "auroc_by_source": {
+    "artnitolog": 0.9899,
+    "gohumanize": 0.9828,
+    "gpt_wiki_intro": 0.9133,
+    "hape": 0.9989,
+    "hc3": 1.0,
+    "mage": 0.8941
+   },
+   "auroc_academic": 0.9976
+  },
+  {
+   "model": "sentence_window",
+   "auroc": 0.9089,
+   "tpr_at_1fpr": 0.4724,
+   "acc_at_05": 0.8254
+  }
+ ],
+ "n_train": 39570,
+ "n_test": 9129,
+ "thresholds": {
+  "fpr_1": 0.8714837631678961,
+  "fpr_5": 0.5289760651004046,
+  "fpr_10": 0.28397514719602346,
+  "fpr_20": 0.11498930895935001
+ },
+ "built": "2026-12-01"
+}
